@@ -1,6 +1,23 @@
 # K8s Resource Types
 
+## Namespaces
+
+Used to group resources...
+
+`kubectl explain namespace` for all the possible configurations
+
+```yaml
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: bob
+```
+
+If you don't create or specify a namespace resources end up in the default namespace...or whichever namespace is currently selected.
+
 ## Pods
+
+
 
 ### spec
 
