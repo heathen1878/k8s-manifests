@@ -33,10 +33,11 @@ spec:
           port: 80
       resources:
         limits:
-          memory: "500Mi"
+          memory: 256Mi
+          cpu: 1
         requests:
-          memory: "500Mi"
-          cpu: "1"
+          memory: 64Mi
+          cpu: 100m
       securityContext:
         allowPrivilegeEscalation: false
         privileged: false

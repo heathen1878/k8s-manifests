@@ -1,5 +1,7 @@
 # K8s Resource Types
 
+[Kubectl](kubectl.md)
+
 ## Namespaces
 
 Used to group resources...
