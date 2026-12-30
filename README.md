@@ -38,18 +38,14 @@ kubectl apply -f manifests/nginx_pod.yml
 
 ![](assets/pod.png)
 
-
-
-
 ## ReplicaSet
 
-Deploys a given number of pods as defined by replicas to thw k8s nodes.
+Deploys a given number of pods as defined by replicas to the k8s nodes.
 The replicaset uses labels to determine which pods are part of a replicaset. 
 
 The examples below show replicaset which consume existing pods as their labels match and a replicaset with newly built pods.
 
 You could deploy a single pod with a replicaset to ensure you always have a pod running for that application.
-
 
 [replica set incl. pod above](manifests/replicaset_pod_including_existing.yml)
 

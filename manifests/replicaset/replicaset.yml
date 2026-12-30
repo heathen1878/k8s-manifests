@@ -1,0 +1,53 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: rs
+---
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: fe-rs
+  namespace: rs
+  labels:
+    app: fe
+    type: frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: fe
+      type: frontend
+      ha: 'true'
+  template:
+    metadata:
+      labels:
+        app: fe
+        type: frontend
+        ha: 'true'
+    spec:
+      containers:
+      - name: nginxrs
+        image: nginx
+# ---
+# apiVersion: apps/v1
+# kind: ReplicaSet
+# metadata:
+#   name: nginx-replicaset-incl
+#   labels:
+#     app: nginx
+#     type: frontend
+# spec:
+#   replicas: 2
+#   selector:
+#     matchLabels:
+#       app: nginx
+#       type: frontend
+#   template:
+#     metadata:
+#       labels:
+#         app: nginx
+#         type: frontend
+#     spec:
+#       containers:
+#       - name: nginx
+#         image: nginx
