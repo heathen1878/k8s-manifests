@@ -4,7 +4,7 @@
 
 Used to group resources...
 
-`kubectl explain namespace` for all the possible configurations
+`kubectl explain namespace` for all the possible configurations...e.g. `kubectl explain namespace.metadata`.
 
 ```yaml
 apiVersion: v1
@@ -17,11 +17,19 @@ If you don't create or specify a namespace resources end up in the default names
 
 ## Pods
 
+Smallest deployable unit...
 
+A pod can contain multiple containers e.g. init containers or sidecars - sidecars are generally helpers for the main container.
+
+The specification below is a spec best practice.
 
 ### spec
 
 [Bret Fisher Podspec](https://github.com/BretFisher/podspec/blob/main/pod.yaml)
+
+
+
+
 
 Deploys a single pod to a K8s node.
 

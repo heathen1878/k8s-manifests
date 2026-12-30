@@ -31,3 +31,13 @@ spec:
         httpGet:
           path: /
           port: 80
+      resources:
+        limits:
+          memory: "500Mi"
+        requests:
+          memory: "500Mi"
+          cpu: "1"
+      securityContext:
+        allowPrivilegeEscalation: false
+        privileged: false
+      terminationGracePeriodSeconds: 120 # depends on what the app is running..
