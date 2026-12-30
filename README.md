@@ -17,6 +17,8 @@ metadata:
 
 If you don't create or specify a namespace resources end up in the default namespace...or whichever namespace is currently selected.
 
+If you delete a namespace all resources in that namespace get deleted too...
+
 ## Pods
 
 Smallest deployable unit...
