@@ -23,14 +23,7 @@ Smallest deployable unit...
 
 A pod can contain multiple containers e.g. init containers or sidecars - sidecars are generally helpers for the main container.
 
-The specification below is a spec best practice.
-
-### spec
-
-[Bret Fisher Podspec](https://github.com/BretFisher/podspec/blob/main/pod.yaml)
-
-
-
+[Pods](manifests/pods/README.md)
 
 
 Deploys a single pod to a K8s node.

@@ -13,6 +13,7 @@ metadata:
     app: nginx
     type: frontend
 spec:
+  terminationGracePeriodSeconds: 120
   nodeSelector:
     workload: frontends
   tolerations:
@@ -27,6 +28,7 @@ spec:
         httpGet:
           path: /
           port: 80
+        initialDelaySeconds: 10
       livenessProbe:
         httpGet:
           path: /
@@ -41,4 +43,10 @@ spec:
       securityContext:
         allowPrivilegeEscalation: false
         privileged: false
-      terminationGracePeriodSeconds: 120 # depends on what the app is running..
+        capabilities:
+          drop:
+            - ALL
+  securityContext:
+    seccompProfile:
+      type: RuntimeDefault
+    runAsNonRoot: true
